@@ -1,0 +1,13 @@
+JSON
+{
+  "name": "finanflow-pro",
+  "version": "2.1.0",
+  "description": "FinanFlow Pro",
+  "dependencies": {
+    "@capacitor/android": "^8.5.1",
+    "@capacitor/core": "^8.5.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.1"
+  }
+}
